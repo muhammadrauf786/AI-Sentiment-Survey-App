@@ -1,0 +1,16 @@
+{
+    "name": "ai-developer/ai-sentiment-survey-app",
+    "description": "AI Sentiment Survey App",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^10.0 || ^11.0",
+        "openai-php/client": "^0.8"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
